@@ -27,7 +27,7 @@ Analyze this cosmetics ad image as Instagram post:
 Concise bullet summary:<|eot_id|><|start_header_id|>assistant<|end_header_id|>"""
 
     chat = client.chat.completions.create(
-        model="meta-llama/llama-3.2-90b-vision-preview", # Updated to a stable Groq vision model
+        model="meta-llama/llama-4-scout-17b-16e-instruct", # Updated to a stable Groq vision model
         messages=[
             {"role": "user", "content": [
                 {"type": "text", "text": prompt},
@@ -50,7 +50,7 @@ Varied examples: "glowy af 🔥", "pricey sis?", "need this asap 💸✨", "#ski
 JSON ONLY: {{"thought": "private", "reaction": "love/etc", "comment": "varied text or null", "click": true/false}}"""
 
     chat = client.chat.completions.create(
-        model="llama-3.1-8b-instant", # Fast, stable model for rapid agent simulation
+        model="meta-llama/llama-4-maverick-17b-128e-instruct", # Fast, stable model for rapid agent simulation
         messages=[{"role": "user", "content": agent_prompt}],
         temperature=1.0,
         top_p=0.9,
