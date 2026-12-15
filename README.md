@@ -1,16 +1,8 @@
----
-title: Social Ai Agent
-emoji: 👁
-colorFrom: yellow
-colorTo: yellow
-sdk: docker
-pinned: false
-license: mit
----
-
 # Vibe-Adaptive Social Media Engagement Simulator API
 
 Final Year Project component – **Vibe-Adaptive Advertisement Optimizer Using Reinforcement Learning**.
+[https://github.com/adharsh9-coder/Vibe-backend]
+(https://github.com/adharsh9-coder/Vibe-backend)
 
 This Space exposes an API that simulates **human-like social media engagement** on cosmetics ad images.  
 It generates realistic **likes, reactions, CTR, and comments** that mimic data returned by platforms like Instagram/Facebook Graph API and is used to train and test our RL feedback loop.
